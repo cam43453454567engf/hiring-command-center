@@ -1,0 +1,25 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "crons": [
+    {
+      "path": "/api/cron/sync",
+      "schedule": "*/15 * * * *"
+    },
+    {
+      "path": "/api/cron/digest",
+      "schedule": "0 14 * * *"
+    },
+    {
+      "path": "/api/cron/grade-interviews",
+      "schedule": "*/15 * * * *"
+    },
+    {
+      "path": "/api/cron/score-applications",
+      "schedule": "*/10 * * * *"
+    },
+    {
+      "path": "/api/cron/auto-move-completed-interviews",
+      "schedule": "*/15 * * * *"
+    }
+  ]
+}
